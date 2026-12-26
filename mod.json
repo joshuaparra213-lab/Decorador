@@ -1,0 +1,9 @@
+{
+    "geode": "6.2.0",
+    "gd": { "android": "2.2091" },
+    "id": "jugador.decorador",
+    "name": "Decorador",
+    "version": "v1.0.0",
+    "developer": "Jugador",
+    "description": "Agrega decoraciones a los objetos seleccionados en el editor."
+}
